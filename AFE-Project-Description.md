@@ -16,5 +16,4 @@ The BMS is the heart of an electric vehicle, and is critical to the safety of th
 * PCB for entire AFE (2 layers within 100mmx100mm)
 * Documentation on functionality and features
 * This is a High Voltage PCB, a document must be created with screenshots demonstrating all the HV isolation rules followed
-* Timeline
-* Resources
+
