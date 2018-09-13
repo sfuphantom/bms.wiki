@@ -1,0 +1,20 @@
+# BMS Analog Front End (AFE)
+### Responsible Engineers
+Jarod Krane & Hanieh Zahiremami
+### High Level Project Objective
+To develop a BMS that can monitor and passively balance lithium ion cells.
+### Purpose of the Project
+The BMS is the heart of an electric vehicle, and is critical to the safety of the driver when using a lithium ion battery pack.
+### Deliverables
+* High level system block diagram of BMS AFE boards (connections with each other, with battery pack, and with BMS master)
+* BOM for all components needed to use BQ76PL455A IC
+* Schematic for balancing/sensing section of AFE
+* Schematic for IC peripherals (decoupling capacitors, power transistors…)
+* Schematic for connections to battery cells
+* Schematic for UART connection to BMS master
+* Schematic for isolated differential communication to other AFEs
+* PCB for entire AFE (2 layers within 100mmx100mm)
+* Documentation on functionality and features
+* This is a High Voltage PCB, a document must be created with screenshots demonstrating all the HV isolation rules followed
+* Timeline
+* Resources
