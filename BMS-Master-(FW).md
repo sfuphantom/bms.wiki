@@ -1,4 +1,4 @@
-# BMS Master Firmware
+# BMS Master Firmware Project Description
 ### Responsible Engineers
 Xinglu Wang & Felix Sam
 ### High Level Project Objective
