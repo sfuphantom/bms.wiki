@@ -1,4 +1,4 @@
-# BMS Analog Front End (AFE)
+# BMS Analog Front End (AFE) Project Description
 ### Responsible Engineers
 Jarod Krane & Hanieh Zahiremami
 ### High Level Project Objective
