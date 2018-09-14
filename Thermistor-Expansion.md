@@ -1,4 +1,4 @@
-# BMS Thermistor Expansion
+# BMS Thermistor Expansion Project Description
 ### Responsible Engineers
 Will McKnight & ______
 ### High Level Project Objective
