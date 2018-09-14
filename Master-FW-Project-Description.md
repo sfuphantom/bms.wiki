@@ -7,6 +7,7 @@ To use the TMS570LS1224 to communicate with and control the BQ76PL455A-Q1
 The BMS is the heart of an electric vehicle, and is critical to the safety of the driver when using a lithium ion battery pack.
 ### Deliverables
 Fall 2018
+* High level system block diagram of BMS master, thermistor expansion board, all AFEs, battery pack, shutdown circuit, AIRs, charger, charging shutdown circuit
 * Understanding how to use the TMS570LS1224 UART protocol
 * Understanding how to use the TMS570LS1224 CAN protocol
 * Understanding how to use the BQ76PL455A-Q1 UART protocol
