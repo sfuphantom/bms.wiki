@@ -1,6 +1,6 @@
 # Charger & Charging SDC Project Description
 ### Responsible Engineers
-____ & ____
+Andrei Divinagracia & Chris Vattathichirayil
 ### High Level Project Objective
 To design the charging and charging safety system for the electric vehicle.
 ### Purpose of the Project
