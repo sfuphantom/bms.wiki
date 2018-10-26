@@ -21,6 +21,6 @@ The BMS is the heart of an electric vehicle, and is critical to the safety of th
 * Depopulate R10, R11, R20, R30
 ### Steps to convert boards to downstream daisy-chained AFEs
 * Populate R10, R11, R20, R30 
-    connecting RX, TX, VP, to VIO and wakeup to ground
+(connecting RX, TX, VP, to VIO and wakeup to ground)
 * Depopulate J1
-
+* For unused cells on the final daisy chained board depopulate all components of the Vsense_EQ schematic of the corresponding unused cells. Short across all zener diode pads from top line to the highest used cell 
