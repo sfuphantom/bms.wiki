@@ -18,5 +18,6 @@ The BMS is the heart of an electric vehicle, and is critical to the safety of th
 * This is a High Voltage PCB, a document must be created with screenshots demonstrating all the HV isolation rules followed
 
 ### Steps to convert boards to top UART board
+
 ### Steps to convert boards to downstream daisy-chained AFEs
 
