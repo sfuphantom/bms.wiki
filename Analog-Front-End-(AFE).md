@@ -1,6 +1,6 @@
 # BMS Analog Front End (AFE) Project Description
 ### Responsible Engineers
-Jarod Krane & Hanieh Zahiremami
+Jarod Krane 
 ### High Level Project Objective
 To develop a BMS that can monitor and passively balance lithium ion cells.
 ### Purpose of the Project
