@@ -1,6 +1,6 @@
 # BMS Thermistor Expansion Project Description
 ### Responsible Engineers
-Will McKnight & Erik Seidelmann
+Will McKnight
 ### High Level Project Objective
 To act as the master in the master/slave BMS configuration while simultaneously measuring the accumulator cell temperatures
 ### Purpose of the Project
